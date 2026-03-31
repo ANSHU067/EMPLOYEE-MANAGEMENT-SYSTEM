@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+body{
+  color: #ffffff;
+  background-color: #0b0b0f;
+  min-height: 100vh;
+}
+
+input, textarea, select, button {
+  color: inherit;
+}
+
+#tasklist::-webkit-scrollbar{
+    background-color: transparent;
+    height: 5px;
+}
+#tasklist::-webkit-scrollbar-thumb{
+  background-color: rgb(143, 143, 143);
+  border-radius: 50px;
+}
